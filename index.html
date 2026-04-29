@@ -1,0 +1,1947 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Global Offshore</title>
+  <meta name="description" content="Global Offshore – Soluções completas em engenharia subaquática: inspeções, dragagem, construção e manutenção de estruturas marítimas. Simões Filhos, Bahia." />
+  <meta name="keywords" content="engenharia subaquática, mergulho offshore, inspeção de casco, dragagem, estruturas marítimas, Bahia, UWILD, solda submarina" />
+  <meta name="author" content="Global Offshore" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://globaloffshore.com.br/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://globaloffshore.com.br/" />
+  <meta property="og:title" content="Global Offshore" />
+  <meta property="og:description" content="Não vendemos equipes de mergulho, vendemos soluções subaquáticas. Engenharia subaquática com excelência." />
+  <meta property="og:image" content="https://globaloffshore.com.br/logo.png" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Global Offshore" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Global Offshore" />
+  <meta name="twitter:description" content="Soluções completas em engenharia subaquática." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── VARIÁVEIS ── */
+    :root {
+      --navy:        #0B1929;
+      --navy-mid:    #122743;
+      --navy-light:  #1A3A5C;
+      --navy-glass:  rgba(11, 25, 41, 0.85);
+      --accent:      #0096D6;
+      --accent-light:#00BFFF;
+      --accent-glow: rgba(0, 150, 214, 0.25);
+      --white:       #FFFFFF;
+      --off-white:   #F0F5FA;
+      --gray-light:  #DDE6F0;
+      --gray:        #7A90A8;
+      --text-dark:   #0B1929;
+      --text-mid:    #2D4A6A;
+      --transition:  0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      --shadow-sm:   0 2px 12px rgba(11,25,41,0.12);
+      --shadow-md:   0 8px 32px rgba(11,25,41,0.20);
+      --shadow-lg:   0 20px 60px rgba(11,25,41,0.30);
+      --radius:      12px;
+    }
+
+    /* ── RESET ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Outfit', sans-serif;
+      color: var(--text-dark);
+      background: var(--white);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    /* ── UTILITÁRIOS ── */
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .section-label {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      line-height: 1;
+      letter-spacing: 1px;
+    }
+    .section-title span { color: var(--accent); }
+    .section-desc {
+      font-size: 1.05rem;
+      color: var(--text-mid);
+      line-height: 1.75;
+      max-width: 640px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 2rem;
+      border-radius: 4px;
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--white);
+      border: 2px solid var(--accent);
+    }
+    .btn-primary:hover {
+      background: var(--accent-light);
+      border-color: var(--accent-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px var(--accent-glow);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,0.5);
+    }
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--navy);
+      border-color: var(--white);
+      transform: translateY(-2px);
+    }
+    .btn-outline-dark {
+      background: transparent;
+      color: var(--navy);
+      border: 2px solid rgba(11,25,41,0.4);
+    }
+    .btn-outline-dark:hover {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+      transform: translateY(-2px);
+    }
+
+    /* ── SCROLL REVEAL ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+    .reveal-delay-5 { transition-delay: 0.5s; }
+    .reveal-delay-6 { transition-delay: 0.6s; }
+
+    /* ══════════════════════════════════════════
+       HEADER
+    ══════════════════════════════════════════ */
+    #header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: var(--white);
+      box-shadow: 0 2px 16px rgba(11,25,41,0.10);
+      transition: background var(--transition), box-shadow var(--transition), padding var(--transition);
+      padding: 0.55rem 0;
+    }
+    #header.scrolled {
+      background: var(--white);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 2px 24px rgba(11,25,41,0.18);
+      padding: 0.4rem 0;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+      background: transparent;
+      border-radius: 10px;
+      padding: 0;
+      border: none;
+      transition: background var(--transition);
+    }
+    .logo:hover { background: rgba(11,25,41,0.06); }
+    .logo-img {
+      height: 68px;
+      width: auto;
+      display: block;
+      border-radius: 10px;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+    .nav a {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 600;
+      font-size: 0.875rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--text-mid);
+      transition: color var(--transition);
+      position: relative;
+    }
+    .nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0;
+      width: 0; height: 2px;
+      background: var(--accent);
+      transition: width var(--transition);
+    }
+    .nav a:hover { color: var(--accent); }
+    .nav a:hover::after { width: 100%; }
+    .nav-cta {
+      background: var(--accent);
+      color: var(--white) !important;
+      padding: 0.5rem 1.25rem;
+      border-radius: 4px;
+    }
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { background: var(--accent-light) !important; }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 4px;
+    }
+    .hamburger span {
+      display: block;
+      width: 26px;
+      height: 2px;
+      background: var(--navy);
+      transition: var(--transition);
+    }
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    /* Mobile Nav */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--navy);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--transition);
+    }
+    .mobile-nav.open {
+      display: flex;
+      opacity: 1;
+      pointer-events: all;
+    }
+    .mobile-nav a {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5rem;
+      letter-spacing: 3px;
+      color: var(--white);
+      transition: color var(--transition);
+    }
+    .mobile-nav a:hover { color: var(--accent); }
+
+    /* ══════════════════════════════════════════
+       HERO
+    ══════════════════════════════════════════ */
+    #hero {
+      position: relative;
+      height: 100vh;
+      min-height: 640px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('Global%20Offshore_midias%20(1)/mergulhador_com_kmb_em_inspecao_de_casco_de_navio..jpg');
+      background-size: cover;
+      background-position: center 30%;
+      transform: scale(1.05);
+      animation: hero-zoom 12s ease-out forwards;
+    }
+    @keyframes hero-zoom {
+      from { transform: scale(1.05); }
+      to   { transform: scale(1.0); }
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        135deg,
+        rgba(11,25,41,0.92) 0%,
+        rgba(11,25,41,0.70) 50%,
+        rgba(11,25,41,0.55) 100%
+      );
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(0,150,214,0.15);
+      border: 1px solid rgba(0,150,214,0.4);
+      border-radius: 100px;
+      padding: 0.4rem 1rem;
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent-light);
+      margin-bottom: 1.5rem;
+      animation: fade-up 0.8s 0.2s ease both;
+    }
+    .hero-badge::before {
+      content: '';
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--accent-light);
+      flex-shrink: 0;
+    }
+    #hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 10vw, 7.5rem);
+      line-height: 0.92;
+      letter-spacing: 4px;
+      color: var(--white);
+      animation: fade-up 0.8s 0.4s ease both;
+    }
+    #hero h1 span { color: var(--accent); }
+    #hero h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      font-weight: 300;
+      color: rgba(255,255,255,0.8);
+      max-width: 580px;
+      margin-top: 1.25rem;
+      line-height: 1.6;
+      animation: fade-up 0.8s 0.6s ease both;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2.5rem;
+      animation: fade-up 0.8s 0.8s ease both;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      animation: fade-up 0.8s 1.0s ease both;
+    }
+    .hero-stat-value {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.8rem;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .hero-stat-label {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.6);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 600;
+    }
+    /* Wave bottom */
+    .hero-wave {
+      position: absolute;
+      bottom: -2px; left: 0; right: 0;
+      z-index: 3;
+      line-height: 0;
+    }
+    .hero-wave svg { width: 100%; height: 80px; }
+
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ══════════════════════════════════════════
+       SOBRE
+    ══════════════════════════════════════════ */
+    #sobre {
+      padding: 7rem 0;
+      background: var(--white);
+    }
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .sobre-images {
+      position: relative;
+      height: 520px;
+    }
+    .sobre-img-main {
+      position: absolute;
+      top: 0; left: 0;
+      width: 72%;
+      height: 78%;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+    }
+    .sobre-img-accent {
+      position: absolute;
+      bottom: 0; right: 0;
+      width: 52%;
+      height: 50%;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      border: 4px solid var(--white);
+    }
+    .sobre-badge-float {
+      position: absolute;
+      top: 50%; left: 58%;
+      transform: translate(-50%, -50%);
+      background: var(--accent);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      z-index: 2;
+    }
+    .sobre-badge-float .val {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.4rem;
+      line-height: 1;
+    }
+    .sobre-badge-float .lbl {
+      font-size: 0.7rem;
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      opacity: 0.9;
+    }
+    .sobre-text .section-desc {
+      color: var(--text-mid);
+      margin: 1.25rem 0 2rem;
+    }
+    .sobre-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 1rem;
+      background: var(--off-white);
+      border-radius: 8px;
+      border-left: 3px solid var(--accent);
+    }
+    .feature-icon {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+      color: var(--accent);
+    }
+    .feature-item h3 {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--navy);
+      margin-bottom: 0.2rem;
+    }
+    .feature-item p {
+      font-size: 0.8rem;
+      color: var(--gray);
+      line-height: 1.4;
+    }
+
+    /* ══════════════════════════════════════════
+       MISSÃO / VISÃO / VALORES
+    ══════════════════════════════════════════ */
+    #mvv {
+      padding: 7rem 0;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+    }
+    #mvv::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,150,214,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    #mvv::after {
+      content: '';
+      position: absolute;
+      bottom: -200px; left: -100px;
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,150,214,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .mvv-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+    .mvv-header .section-title { color: var(--white); }
+    .mvv-header .section-desc {
+      color: rgba(255,255,255,0.65);
+      margin: 1rem auto 0;
+    }
+    .mvv-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .mvv-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius);
+      padding: 2.5rem 2rem;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .mvv-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition);
+    }
+    .mvv-card:hover {
+      background: rgba(255,255,255,0.07);
+      border-color: rgba(0,150,214,0.3);
+      transform: translateY(-4px);
+    }
+    .mvv-card:hover::before { transform: scaleX(1); }
+    .mvv-icon {
+      width: 56px; height: 56px;
+      background: rgba(0,150,214,0.15);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      color: var(--accent);
+    }
+    .mvv-icon svg { width: 28px; height: 28px; }
+    .mvv-card h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 1.5px;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+    .mvv-card p {
+      font-size: 0.92rem;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.75;
+    }
+
+    /* ══════════════════════════════════════════
+       SERVIÇOS
+    ══════════════════════════════════════════ */
+    #servicos {
+      padding: 7rem 0;
+      background: var(--off-white);
+    }
+    .servicos-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: flex-end;
+      margin-bottom: 4rem;
+    }
+    .servicos-header .section-desc { max-width: 100%; }
+    .servicos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+    .servico-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2rem 1.75rem;
+      transition: var(--transition);
+      border: 1px solid var(--gray-light);
+      position: relative;
+      overflow: hidden;
+      cursor: default;
+    }
+    .servico-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      opacity: 0;
+      transition: opacity var(--transition);
+      z-index: 0;
+    }
+    .servico-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: transparent;
+    }
+    .servico-card:hover::after { opacity: 1; }
+    .servico-card:hover .servico-icon { color: var(--accent); background: rgba(0,150,214,0.2); }
+    .servico-card:hover h3 { color: var(--white); }
+    .servico-card:hover p { color: rgba(255,255,255,0.7); }
+    .servico-card:hover .servico-num { color: rgba(255,255,255,0.08); }
+    .servico-card > * { position: relative; z-index: 1; }
+    .servico-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 3.5rem;
+      line-height: 1;
+      color: rgba(0,0,0,0.05);
+      position: absolute;
+      top: 0.5rem; right: 1rem;
+      transition: color var(--transition);
+    }
+    .servico-icon {
+      width: 48px; height: 48px;
+      background: rgba(0,150,214,0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+      transition: var(--transition);
+    }
+    .servico-icon svg { width: 24px; height: 24px; }
+    .servico-card h3 {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+      transition: color var(--transition);
+      line-height: 1.3;
+    }
+    .servico-card p {
+      font-size: 0.82rem;
+      color: var(--gray);
+      line-height: 1.55;
+      transition: color var(--transition);
+    }
+
+    /* ══════════════════════════════════════════
+       GALERIA
+    ══════════════════════════════════════════ */
+    #galeria {
+      padding: 7rem 0;
+      background: var(--navy);
+    }
+    .galeria-header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+    .galeria-header .section-title { color: var(--white); }
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 220px;
+      gap: 0.75rem;
+    }
+    .galeria-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .galeria-item.span-2 { grid-column: span 2; }
+    .galeria-item.span-row { grid-row: span 2; }
+    .galeria-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .galeria-item:hover img { transform: scale(1.08); }
+    .galeria-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(11,25,41,0.85) 0%, transparent 60%);
+      opacity: 0;
+      transition: opacity var(--transition);
+      display: flex;
+      align-items: flex-end;
+      padding: 1.25rem;
+    }
+    .galeria-item:hover .galeria-overlay { opacity: 1; }
+    .galeria-caption {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      color: var(--white);
+      line-height: 1.3;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.95);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 90vw;
+      max-height: 90vh;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 1.5rem; right: 2rem;
+      font-size: 2.5rem;
+      color: var(--white);
+      cursor: pointer;
+      line-height: 1;
+      opacity: 0.7;
+      transition: opacity 0.2s;
+    }
+    .lightbox-close:hover { opacity: 1; }
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: var(--white);
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1.4rem;
+      opacity: 0.7;
+      transition: background 0.2s, opacity 0.2s;
+      user-select: none;
+    }
+    .lightbox-nav:hover { background: rgba(255,255,255,0.25); opacity: 1; }
+    .lightbox-prev { left: 1.5rem; }
+    .lightbox-next { right: 1.5rem; }
+    @media (max-width: 600px) {
+      .lightbox-nav { width: 40px; height: 40px; font-size: 1.1rem; }
+      .lightbox-prev { left: 0.5rem; }
+      .lightbox-next { right: 0.5rem; }
+    }
+
+    /* ══════════════════════════════════════════
+       MERCADO
+    ══════════════════════════════════════════ */
+    #mercado {
+      padding: 7rem 0;
+      background: var(--white);
+    }
+    .mercado-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .mercado-visual {
+      position: relative;
+      height: 480px;
+    }
+    .mercado-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+    }
+    .mercado-tag {
+      position: absolute;
+      bottom: 2rem; left: -1.5rem;
+      background: var(--navy);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-md);
+    }
+    .mercado-tag .icon {
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .mercado-tag strong {
+      display: block;
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .mercado-tag span {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.6);
+    }
+    .mercado-sectors {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .sector-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.25rem;
+      background: var(--off-white);
+      border-radius: 8px;
+      transition: var(--transition);
+      border: 1px solid transparent;
+    }
+    .sector-item:hover {
+      border-color: var(--accent);
+      background: rgba(0,150,214,0.05);
+      transform: translateX(6px);
+    }
+    .sector-icon {
+      width: 40px; height: 40px;
+      background: var(--navy);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    .sector-icon svg { width: 20px; height: 20px; }
+    .sector-item h3 {
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--navy);
+    }
+    .sector-item p {
+      font-size: 0.8rem;
+      color: var(--gray);
+    }
+
+    /* ══════════════════════════════════════════
+       CONTATO
+    ══════════════════════════════════════════ */
+    #contato {
+      padding: 7rem 0;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+    }
+    #contato::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 20% 50%, rgba(0,150,214,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(0,150,214,0.08) 0%, transparent 40%);
+      pointer-events: none;
+    }
+    .contato-grid {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .contato-info .section-desc { margin: 1.25rem auto 2.5rem; }
+    .contato-items { align-items: center; }
+    .social-links { justify-content: center; }
+    .contato-info .section-title { color: var(--white); }
+    .contato-info .section-desc {
+      color: rgba(255,255,255,0.65);
+      margin: 1.25rem 0 2.5rem;
+    }
+    .contato-items {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .contato-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      color: rgba(255,255,255,0.8);
+    }
+    .contato-item-icon {
+      width: 44px; height: 44px;
+      background: rgba(0,150,214,0.15);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    .contato-item-icon svg { width: 22px; height: 22px; }
+    .contato-item-text strong {
+      display: block;
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+    .contato-item-text span { font-size: 0.95rem; }
+    .social-links {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-top: 2rem;
+    }
+    .social-link {
+      width: 44px; height: 44px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.7);
+      transition: var(--transition);
+    }
+    .social-link svg { width: 20px; height: 20px; }
+    .social-link:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--white);
+      transform: translateY(-3px);
+    }
+
+    /* ══════════════════════════════════════════
+       FOOTER
+    ══════════════════════════════════════════ */
+    #footer .social-link {
+      background: rgba(11,25,41,0.05);
+      border: 1px solid var(--gray-light);
+      color: var(--text-mid);
+    }
+    #footer .social-link:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--white);
+    }
+    #footer {
+      background: var(--white);
+      padding: 4rem 0 2rem;
+      border-top: 1px solid var(--gray-light);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--gray-light);
+    }
+    .footer-brand .logo { margin-bottom: 1.25rem; width: fit-content; }
+    .footer-brand p {
+      font-size: 0.875rem;
+      color: var(--gray);
+      line-height: 1.65;
+      max-width: 280px;
+    }
+    .footer-col h4 {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+    }
+    .footer-col ul li { margin-bottom: 0.6rem; }
+    .footer-col ul li a {
+      font-size: 0.875rem;
+      color: var(--gray);
+      transition: color var(--transition);
+    }
+    .footer-col ul li a:hover { color: var(--accent); }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1.75rem;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .footer-bottom p {
+      font-size: 0.8rem;
+      color: var(--gray);
+    }
+    .footer-bottom p a { color: var(--accent); }
+
+    /* ══════════════════════════════════════════
+       WHATSAPP FLUTUANTE
+    ══════════════════════════════════════════ */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 900;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 28px rgba(37,211,102,0.55);
+    }
+    .whatsapp-float svg {
+      width: 30px;
+      height: 30px;
+      fill: var(--white);
+    }
+
+    /* ══════════════════════════════════════════
+       BACK TO TOP
+    ══════════════════════════════════════════ */
+    #back-top {
+      position: fixed;
+      bottom: 6rem;
+      right: 2rem;
+      z-index: 900;
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--navy-mid);
+      border: 1px solid rgba(0,150,214,0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--transition), transform var(--transition);
+    }
+    #back-top.visible { opacity: 1; pointer-events: all; }
+    #back-top:hover { transform: translateY(-3px); }
+    #back-top svg { width: 20px; height: 20px; }
+
+    /* ══════════════════════════════════════════
+       RESPONSIVE
+    ══════════════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+      .footer-brand { grid-column: span 2; }
+      .servicos-grid { grid-template-columns: repeat(2, 1fr); }
+      .galeria-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .nav { display: none; }
+      .hamburger { display: flex; }
+      .sobre-grid,
+      .mvv-grid,
+      .servicos-header,
+      .mercado-grid,
+      .contato-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .sobre-images { height: 320px; }
+      .mercado-visual { height: 280px; }
+      .mercado-tag { left: 1rem; bottom: -1rem; }
+      .hero-stats { gap: 1.5rem; }
+      .hero-stat-value { font-size: 2rem; }
+      .galeria-grid { grid-template-columns: repeat(2, 1fr); }
+      .galeria-item.span-2 { grid-column: span 1; }
+      .galeria-item.span-row { grid-row: span 1; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-brand { grid-column: span 1; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .servicos-grid { grid-template-columns: repeat(2, 1fr); }
+      .galeria-grid { grid-template-columns: 1fr; }
+      .sobre-features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     HEADER
+══════════════════════════════════════════ -->
+<header id="header" role="banner">
+  <div class="container header-inner">
+    <a href="#" class="logo" aria-label="Global Offshore – Página inicial">
+      <img
+        src="logo.png"
+        alt="Global Offshore Engenharia Subaquática"
+        class="logo-img"
+        width="130"
+        height="52"
+        loading="eager"
+      />
+    </a>
+
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#mercado">Mercado</a>
+      <a href="#contato" class="nav-cta">Contato</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Menu mobile">
+  <a href="#"         class="mobile-link">Início</a>
+  <a href="#sobre"    class="mobile-link">Sobre</a>
+  <a href="#servicos" class="mobile-link">Serviços</a>
+  <a href="#galeria"  class="mobile-link">Galeria</a>
+  <a href="#mercado"  class="mobile-link">Mercado</a>
+  <a href="#contato"  class="mobile-link">Contato</a>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+<section id="hero" role="main" aria-labelledby="hero-heading">
+  <div class="hero-bg" role="img" aria-label="Mergulhador com capacete KMB realizando inspeção de casco de navio"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-content">
+    <div class="hero-badge">Excelência Subaquática</div>
+
+    <h1 id="hero-heading">
+      Global<br /><span>Offshore</span>
+    </h1>
+
+    <h2>
+      Não vendemos equipes de mergulho, vendemos soluções subaquáticas — integrando expertise técnica, tecnologia e segurança para projetos marítimos de alta complexidade.
+    </h2>
+
+    <div class="hero-actions">
+      <a href="#servicos" class="btn btn-primary">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 8 16 12 12 16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+        Nossos serviços
+      </a>
+      <a href="#contato" class="btn btn-outline">Fale conosco</a>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-value">35+</div>
+        <div class="hero-stat-label">Anos de experiência</div>
+      </div>
+      <div>
+        <div class="hero-stat-value">15</div>
+        <div class="hero-stat-label">Serviços especializados</div>
+      </div>
+      <div>
+        <div class="hero-stat-value">100%</div>
+        <div class="hero-stat-label">Comprometimento</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SOBRE
+══════════════════════════════════════════ -->
+<section id="sobre" aria-labelledby="sobre-title">
+  <div class="container">
+    <div class="sobre-grid">
+      <!-- Imagens -->
+      <div class="sobre-images reveal">
+        <img
+          class="sobre-img-main"
+          src="Global%20Offshore_midias%20(1)/inspecao_de_casco_de_navio..jpg"
+          alt="Inspeção de casco de navio realizada pela Global Offshore"
+          loading="lazy"
+        />
+        <img
+          class="sobre-img-accent"
+          src="Global%20Offshore_midias%20(1)/midia_6.jpg"
+          alt="Operação subaquática da equipe Global Offshore"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Texto -->
+      <div class="sobre-text">
+        <p class="section-label reveal reveal-delay-1">Nossa história</p>
+        <h2 class="section-title reveal reveal-delay-2" id="sobre-title">
+          Três décadas de <span>soluções</span> subaquáticas
+        </h2>
+        <p class="section-desc reveal reveal-delay-3">
+          A Global Offshore é construída a cada dia por profissionais que compartilham a mesma filosofia: a busca pela excelência na integração da engenharia ao meio ambiente nas atividades offshore. As soluções que criamos para os desafios do nosso trabalho são pautadas pela paixão e admiração que temos pela natureza, pelo respeito e orgulho de participar de grandes projetos.
+        </p>
+
+        <div class="sobre-features reveal reveal-delay-4">
+          <div class="feature-item">
+            <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <div>
+              <h3>Segurança em primeiro lugar</h3>
+              <p>Práticas operacionais consistentes para risco mínimo</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            <div>
+              <h3>Alta tecnologia</h3>
+              <p>Equipamentos modernos e equipe altamente qualificada</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            <div>
+              <h3>Precisão operacional</h3>
+              <p>Redução de riscos e continuidade de ativos estratégicos</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <div>
+              <h3>Equipe especializada</h3>
+              <p>Profissionais certificados e experientes em operações complexas</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#contato" class="btn btn-outline-dark reveal reveal-delay-5">
+          Fale com nossa equipe
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     MISSÃO / VISÃO / VALORES
+══════════════════════════════════════════ -->
+<section id="mvv" aria-labelledby="mvv-title">
+  <div class="container">
+    <div class="mvv-header">
+      <p class="section-label reveal">Identidade corporativa</p>
+      <h2 class="section-title reveal reveal-delay-1" id="mvv-title">
+        Missão, <span>Visão</span> e Valores
+      </h2>
+      <p class="section-desc reveal reveal-delay-2" style="color:rgba(255,255,255,0.65); margin: 1rem auto 0;">
+        Os pilares que guiam cada operação e cada decisão da Global Offshore desde a sua fundação.
+      </p>
+    </div>
+
+    <div class="mvv-grid">
+      <div class="mvv-card reveal reveal-delay-1">
+        <div class="mvv-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3>Missão</h3>
+        <p>Oferecer serviços de engenharia subaquática com alto padrão de qualidade, segurança e eficiência, contribuindo para a construção, manutenção e recuperação de estruturas em ambientes aquáticos.</p>
+      </div>
+
+      <div class="mvv-card reveal reveal-delay-2">
+        <div class="mvv-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3>Visão</h3>
+        <p>Consolidar-se como empresa de referência no setor offshore, reconhecida pela excelência operacional, inovação contínua e capacidade de executar projetos complexos com segurança e eficiência, expandindo sustentavelmente no mercado de engenharia subaquática.</p>
+      </div>
+
+      <div class="mvv-card reveal reveal-delay-3">
+        <div class="mvv-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3>Valores</h3>
+        <p>Expertise técnica aliada à tecnologia de ponta, equipe altamente qualificada, comprometimento com a segurança, responsabilidade ambiental e entrega de resultados que garantem a integridade e continuidade dos ativos estratégicos dos nossos clientes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SERVIÇOS
+══════════════════════════════════════════ -->
+<section id="servicos" aria-labelledby="servicos-title">
+  <div class="container">
+    <div class="servicos-header">
+      <div>
+        <p class="section-label reveal">O que fazemos</p>
+        <h2 class="section-title reveal reveal-delay-1" id="servicos-title">
+          Soluções <span>completas</span> em engenharia subaquática
+        </h2>
+      </div>
+      <p class="section-desc reveal reveal-delay-2">
+        Nossa meta é inovar para crescer, reduzir custos e executar projetos com eficiência e qualidade. Conheça a amplitude dos nossos serviços especializados.
+      </p>
+    </div>
+
+    <div class="servicos-grid">
+
+      <article class="servico-card reveal reveal-delay-1">
+        <span class="servico-num" aria-hidden="true">01</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6.13l1.27-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <h3>Serviços em embarcações</h3>
+        <p>Soluções completas para manutenção, inspeção e recuperação em embarcações de todos os portes.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-2">
+        <span class="servico-num" aria-hidden="true">02</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>UWILD – Inspeção subaquática</h3>
+        <p>Under Water Survey in Lieu of Drydocking: inspeção subaquática como alternativa ao dique seco.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-3">
+        <span class="servico-num" aria-hidden="true">03</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+        </div>
+        <h3>Raspagem de casco</h3>
+        <p>Remoção de incrustações e bioincrustações do casco para melhora de desempenho e eficiência.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-1">
+        <span class="servico-num" aria-hidden="true">04</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3>Relatório com vídeo e foto</h3>
+        <p>Documentação completa com imagens e vídeos subaquáticos para laudos técnicos precisos.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-2">
+        <span class="servico-num" aria-hidden="true">05</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <h3>Salvatagem e troca de thrusters</h3>
+        <p>Operações de salvatagem e substituição de thrusters e trustes em plataformas offshore.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-3">
+        <span class="servico-num" aria-hidden="true">06</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3>Inspeções biológicas</h3>
+        <p>Avaliação e monitoramento de organismos marinhos em estruturas subaquáticas.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-1">
+        <span class="servico-num" aria-hidden="true">07</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+        </div>
+        <h3>Corte e solda submarina</h3>
+        <p>Serviços de corte e solda em ambiente subaquático com equipamentos especializados e certificados.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-2">
+        <span class="servico-num" aria-hidden="true">08</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+        </div>
+        <h3>Polimento de hélices</h3>
+        <p>Acabamento e polimento subaquático de hélices para otimização do desempenho e economia de combustível.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-3">
+        <span class="servico-num" aria-hidden="true">09</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="7.76" y2="7.76"/><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="7.76" y2="16.24"/><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"/></svg>
+        </div>
+        <h3>Instalação de anodos</h3>
+        <p>Instalação de anodos de sacrifício para proteção catódica de estruturas metálicas submersas.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-1">
+        <span class="servico-num" aria-hidden="true">10</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3>Mangotes de offload (Rigger)</h3>
+        <p>Inspeção e manutenção de mangotes de offload com suporte de Rigger especializado.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-2">
+        <span class="servico-num" aria-hidden="true">11</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h3>Inspeção de docagem e desdocagem</h3>
+        <p>Vistoria técnica durante processos de docagem e desdocagem de embarcações e plataformas.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-3">
+        <span class="servico-num" aria-hidden="true">12</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
+        </div>
+        <h3>Construção e recuperação marítima</h3>
+        <p>Construção, manutenção e recuperação de estruturas em ambientes marítimos com total segurança operacional.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-1">
+        <span class="servico-num" aria-hidden="true">13</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>Dragagem</h3>
+        <p>Operações de dragagem para aprofundamento, manutenção e desassoreamento de canais e estruturas portuárias.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-2">
+        <span class="servico-num" aria-hidden="true">14</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </div>
+        <h3>Troca de Thrusters</h3>
+        <p>Substituição subaquática de propulsores laterais em plataformas e embarcações sem necessidade de dique.</p>
+      </article>
+
+      <article class="servico-card reveal reveal-delay-3">
+        <span class="servico-num" aria-hidden="true">15</span>
+        <div class="servico-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <h3>Medição de espessura e potencial eletroquímico de estacas</h3>
+        <p>Avaliação técnica de espessura metálica e análise do potencial eletroquímico de estacas e estruturas submersas, garantindo integridade estrutural e vida útil prolongada dos ativos.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     GALERIA
+══════════════════════════════════════════ -->
+<section id="galeria" aria-labelledby="galeria-title">
+  <div class="container">
+    <div class="galeria-header">
+      <p class="section-label reveal">Nossos projetos</p>
+      <h2 class="section-title reveal reveal-delay-1" id="galeria-title">
+        <span>Operações</span> em campo
+      </h2>
+    </div>
+
+    <div class="galeria-grid">
+
+      <div class="galeria-item span-2 reveal" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/mergulhador_com_kmb_em_inspecao_de_casco_de_navio..jpg"
+             alt="Mergulhador com capacete KMB realizando inspeção de casco de navio" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Inspeção de casco com mergulhador KMB</p>
+        </div>
+      </div>
+
+      <div class="galeria-item span-row reveal reveal-delay-1" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/inspecao_de_casco_de_navio..jpg"
+             alt="Inspeção de casco de navio" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Inspeção de casco de navio</p>
+        </div>
+      </div>
+
+      <div class="galeria-item reveal reveal-delay-2" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/midia_7.jpg"
+             alt="Operação subaquática Global Offshore" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Operação subaquática</p>
+        </div>
+      </div>
+
+      <div class="galeria-item reveal reveal-delay-3" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/midia_9.jpg"
+             alt="Serviço subaquático offshore" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Serviço offshore</p>
+        </div>
+      </div>
+
+      <div class="galeria-item reveal" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/manutencao_e_inspecao_em_3800m_de_emissario_profundidade_variando_de_7_a_24m..jpg"
+             alt="Manutenção e inspeção em emissário submarino de 3800m" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Inspeção em emissário submarino — 3800m</p>
+        </div>
+      </div>
+
+      <div class="galeria-item reveal reveal-delay-1" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/resgate_de_passarela_metalica_utilizando_sacos_elevatorios..jpg"
+             alt="Resgate de passarela metálica com sacos elevatórios" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Resgate com sacos elevatórios</p>
+        </div>
+      </div>
+
+      <div class="galeria-item reveal reveal-delay-2" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/servico_de_retirada_de_eixo_e_helice.jpg"
+             alt="Serviço de retirada de eixo e hélice" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Retirada de eixo e hélice</p>
+        </div>
+      </div>
+
+      <div class="galeria-item reveal reveal-delay-3" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/medicao_de_espessura_e_potencial_eletroquimico_de_estacas_submersas.jpg"
+             alt="Medição de espessura e potencial eletroquímico de estacas submersas" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Medição de espessura e potencial eletroquímico</p>
+        </div>
+      </div>
+
+      <div class="galeria-item reveal" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/preparativos_operacionais_mobilizacao_de_equipamentos_usando_caminhao_munck.jpg"
+             alt="Mobilização de equipamentos com caminhão munck" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Mobilização com caminhão munck</p>
+        </div>
+      </div>
+
+      <div class="galeria-item reveal reveal-delay-1" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/troca_de_disco_para_desbaste_de_estrutura_metalica_liberacao_das_travas_de_seguranca_da_porta_do_hel.jpg"
+             alt="Troca de disco para desbaste de estrutura metálica" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Desbaste de estrutura metálica</p>
+        </div>
+      </div>
+
+      <div class="galeria-item reveal reveal-delay-2" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/midia_10.jpg"
+             alt="Operação de mergulho offshore" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Operação de mergulho offshore</p>
+        </div>
+      </div>
+
+      <div class="galeria-item span-2 reveal reveal-delay-3" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/midia_11.jpg"
+             alt="Equipe Global Offshore em operação" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Equipe Global Offshore em operação</p>
+        </div>
+      </div>
+
+      <div class="galeria-item reveal reveal-delay-1" onclick="openLightbox(this)">
+        <img src="Global%20Offshore_midias%20(1)/midia_6.jpg"
+             alt="Serviço subaquático especializado" loading="lazy" />
+        <div class="galeria-overlay">
+          <p class="galeria-caption">Serviço subaquático especializado</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizar imagem">
+  <span class="lightbox-close" id="lightbox-close" role="button" tabindex="0" aria-label="Fechar">&times;</span>
+  <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Imagem anterior">&#8592;</button>
+  <img id="lightbox-img" src="" alt="" />
+  <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Próxima imagem">&#8594;</button>
+</div>
+
+<!-- ══════════════════════════════════════════
+     MERCADO DE ATUAÇÃO
+══════════════════════════════════════════ -->
+<section id="mercado" aria-labelledby="mercado-title">
+  <div class="container">
+    <div class="mercado-grid">
+      <div class="mercado-text">
+        <p class="section-label reveal">Onde atuamos</p>
+        <h2 class="section-title reveal reveal-delay-1" id="mercado-title">
+          Mercado de <span>atuação</span>
+        </h2>
+        <p class="section-desc reveal reveal-delay-2">
+          Atendemos grandes indústrias que demandam excelência em segurança operacional e continuidade de ativos em ambientes marítimos e subaquáticos exigentes.
+        </p>
+
+        <div class="mercado-sectors">
+          <div class="sector-item reveal reveal-delay-1">
+            <div class="sector-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div>
+              <h3>Petróleo e gás</h3>
+              <p>Inspeção, manutenção e suporte a plataformas e infraestrutura offshore</p>
+            </div>
+          </div>
+          <div class="sector-item reveal reveal-delay-2">
+            <div class="sector-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <div>
+              <h3>Energia</h3>
+              <p>Estruturas subaquáticas para geração e transmissão de energia</p>
+            </div>
+          </div>
+          <div class="sector-item reveal reveal-delay-3">
+            <div class="sector-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <div>
+              <h3>Infraestrutura portuária</h3>
+              <p>Construção, dragagem e manutenção de estruturas portuárias</p>
+            </div>
+          </div>
+          <div class="sector-item reveal reveal-delay-4">
+            <div class="sector-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20v-4H2v4zM2 4h20v4H2V4z"/><path d="M2 12h20"/></svg>
+            </div>
+            <div>
+              <h3>Serviços em navios</h3>
+              <p>UWILD, raspagem de casco, inspeção e manutenção de embarcações</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mercado-visual reveal reveal-delay-2">
+        <img
+          class="mercado-img"
+          src="Global%20Offshore_midias%20(1)/preparativos_operacionais_mobilizacao_de_equipamentos_usando_caminhao_munck.jpg"
+          alt="Equipe Global Offshore realizando mobilização de equipamentos para operação offshore"
+          loading="lazy"
+        />
+        <div class="mercado-tag">
+          <div class="icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <strong>Simões Filhos, Bahia</strong>
+          <span>Via das Torres, 1004 — Cia Sul</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     CONTATO
+══════════════════════════════════════════ -->
+<section id="contato" aria-labelledby="contato-title">
+  <div class="container">
+    <div class="contato-grid">
+      <div class="contato-info">
+        <p class="section-label reveal">Entre em contato</p>
+        <h2 class="section-title reveal reveal-delay-1" id="contato-title">
+          Vamos falar sobre<br />seu <span>projeto</span>
+        </h2>
+        <p class="section-desc reveal reveal-delay-2">
+          Nossa equipe técnica está pronta para analisar as necessidades do seu projeto e apresentar a solução subaquática mais eficiente e segura.
+        </p>
+
+        <div class="contato-items">
+          <div class="contato-item reveal reveal-delay-1">
+            <div class="contato-item-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <strong>E-mail</strong>
+              <span><a href="mailto:global.offshoreltda@gmail.com" style="color:inherit;">global.offshoreltda@gmail.com</a></span>
+            </div>
+          </div>
+          <div class="contato-item reveal reveal-delay-2">
+            <div class="contato-item-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <strong>Endereço</strong>
+              <span>Via das Torres, 1004 — Cia Sul, Simões Filhos/BA</span>
+            </div>
+          </div>
+          <div class="contato-item reveal reveal-delay-3">
+            <div class="contato-item-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="contato-item-text">
+              <strong>CNPJ</strong>
+              <span>06.318.997/0001-09</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links reveal reveal-delay-4">
+          <a href="https://www.instagram.com/globaloffshore.ba/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram da Global Offshore">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/globaloffshorebahia/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook da Global Offshore">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://wa.me/5571999999999" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp da Global Offshore">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img
+            src="logo.png"
+            alt="Global Offshore Engenharia Subaquática"
+            class="logo-img"
+            width="140"
+            height="56"
+            loading="lazy"
+          />
+        </div>
+        <p>Não vendemos equipes de mergulho, vendemos soluções subaquáticas. Entregando excelência em engenharia subaquática com segurança e eficiência.</p>
+        <div class="social-links" style="margin-top:1.5rem;">
+          <a href="https://www.instagram.com/globaloffshore.ba/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/globaloffshorebahia/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#">Início</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#mvv">Missão e valores</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#mercado">Mercado</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">UWILD</a></li>
+          <li><a href="#servicos">Raspagem de casco</a></li>
+          <li><a href="#servicos">Corte e solda submarina</a></li>
+          <li><a href="#servicos">Dragagem</a></li>
+          <li><a href="#servicos">Inspeção biológica</a></li>
+          <li><a href="#servicos">Instalação de anodos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="mailto:global.offshoreltda@gmail.com">global.offshoreltda@gmail.com</a></li>
+          <li><span style="color:rgba(255,255,255,0.5);font-size:.875rem;">Via das Torres, 1004</span></li>
+          <li><span style="color:rgba(255,255,255,0.5);font-size:.875rem;">Cia Sul, Simões Filhos/BA</span></li>
+          <li><span style="color:rgba(255,255,255,0.5);font-size:.875rem;">CNPJ: 06.318.997/0001-09</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Global Offshore. Todos os direitos reservados.</p>
+      <p>CNPJ 06.318.997/0001-09 — Simões Filhos, Bahia</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════
+     RODAPÉ MONTESITE
+══════════════════════════════════════════ -->
+<div id="root"></div>
+<!-- Rodapé MonteSite - Atualização Automática -->
+<div id="montesite-footer-badge"></div>
+<script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+<!-- WhatsApp Flutuante -->
+<!-- ATENÇÃO: Substitua 5571999999999 pelo número real de WhatsApp da empresa -->
+<a
+  href="https://wa.me/5571999999999"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="whatsapp-float"
+  aria-label="Fale conosco pelo WhatsApp"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<!-- Back to top -->
+<button id="back-top" aria-label="Voltar ao topo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<!-- ══════════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════════ -->
+<script>
+  /* ── Header scroll ── */
+  const header = document.getElementById('header');
+  const backTop = document.getElementById('back-top');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    header.classList.toggle('scrolled', y > 60);
+    backTop.classList.toggle('visible', y > 400);
+  }, { passive: true });
+
+  /* ── Hamburger menu ── */
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobile-nav');
+  hamburger.addEventListener('click', () => {
+    const open = hamburger.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open);
+    mobileNav.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  document.querySelectorAll('.mobile-link').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      mobileNav.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  });
+
+  /* ── Scroll reveal ── */
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+  revealEls.forEach(el => observer.observe(el));
+
+  /* ── Lightbox ── */
+  const lightbox      = document.getElementById('lightbox');
+  const lightboxImg   = document.getElementById('lightbox-img');
+  const lightboxClose = document.getElementById('lightbox-close');
+  const lightboxPrev  = document.getElementById('lightbox-prev');
+  const lightboxNext  = document.getElementById('lightbox-next');
+  const galeriaItems  = Array.from(document.querySelectorAll('.galeria-item'));
+  let currentIndex    = 0;
+
+  function openLightbox(el) {
+    currentIndex = galeriaItems.indexOf(el);
+    showImage(currentIndex);
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function showImage(index) {
+    const img = galeriaItems[index].querySelector('img');
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+  }
+
+  function navigate(dir) {
+    currentIndex = (currentIndex + dir + galeriaItems.length) % galeriaItems.length;
+    showImage(currentIndex);
+  }
+
+  lightboxClose.addEventListener('click', closeLightbox);
+  lightboxPrev.addEventListener('click', (e) => { e.stopPropagation(); navigate(-1); });
+  lightboxNext.addEventListener('click', (e) => { e.stopPropagation(); navigate(1); });
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+  lightboxClose.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') closeLightbox(); });
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') navigate(-1);
+    if (e.key === 'ArrowRight') navigate(1);
+  });
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+</script>
+
+</body>
+</html>
